@@ -1,0 +1,41 @@
+# Python
+**/venv/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.venv
+/backend/venv/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+backend/.env
+
+# Node / JS
+**/node_modules/
+**/dist/
+**/dist-ssr/
+.eslintcache
+.node_repl_history
+*.tgz
+*.log
+
+# IDEs / OS
+.DS_Store
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Data
+**/faiss_index/

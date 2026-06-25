@@ -1,0 +1,12 @@
+langchain
+langchain-community
+faiss-cpu
+langchain-google-genai
+google-generativeai
+pypdf
+fastapi
+uvicorn
+crewai
+python-dotenv
+httpx
+python-multipart
